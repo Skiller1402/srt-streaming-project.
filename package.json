@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "express": "^5.1.0",
+    "ffi-napi": "^4.0.3",
+    "fluent-ffmpeg": "^2.1.3"
+  }
+}
